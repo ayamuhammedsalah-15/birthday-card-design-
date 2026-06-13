@@ -1,0 +1,89 @@
+
+
+body{
+    text-align: center;
+    font-family: "Happy Monkey", system-ui;
+    font-weight: 400;
+    font-style: normal;  
+    background-color: rgb(255, 127, 182);
+    margin-top: 200px;
+    color: rgb(255, 255, 255);
+    text-shadow: 0px 0px 3px rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+    align-items: center ;
+
+}
+#im{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 5px solid rgb(127, 16, 66);
+    margin-bottom: 20px;
+}
+
+#font2{
+    background: white;
+    text-align: center;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    color:rgb(127, 16, 66);
+}
+
+p {
+    background: white;
+    text-align: center;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+     color:rgb(127, 16, 66);
+
+}
+
+.giftsection{
+    margin-top: 100px;
+}
+
+.decorateme{
+
+    color: aliceblue;
+}
+
+
+
+.giftimge{
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    width: 400px;
+    height: 400px;
+    border: 5px solid rgb(255, 255, 255);
+    border-radius: 16px;
+    background-image: url("gift.jpg");
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+.giftimge:hover{
+    background-image: url("Happy Birthday.webp");
+ 
+}
+
+#giftimge-happy:hover{
+    background-image: url("reaction.webp");
+}
+
+#giftimge-hot:hover{
+    background-image: url("Blazing\ Heat\ Wave\ GIF.gif");
+}
+
+#giftimge-sad:hover{
+    background-image: url("Sad\ Cry\ GIF\ by\ Piñata\ Farms\ The\ Meme\ App.gif");
+}
+
+#giftimge-love:hover{
+    background-image: url("Best\ Friends\ Love\ GIF\ by\ Nick.gif");
+}
+
